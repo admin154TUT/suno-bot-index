@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:25:47+00:00",
+ "generated": "2026-12-07T15:26:44+00:00",
  "total": 20,
  "alive": 19,
  "dead": 1,
@@ -99,7 +99,7 @@
    "name": "Telegram: Contact @mp3_suno_bot",
    "owner": "ours",
    "alive": false,
-   "state": "не отвечает",
+   "state": "нет такого бота",
    "checked": "2026-12-07",
    "description": ""
   },
