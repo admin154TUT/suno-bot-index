@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:23:12+00:00",
+ "generated": "2026-12-07T15:25:47+00:00",
  "total": 20,
  "alive": 19,
  "dead": 1,
@@ -9,6 +9,7 @@
    "name": "Suno | Скачать музыку в Telegram",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Скачать музыку из Suno: MP3 с обложкой за 20–40 секунд. Бесплатно, 10 в день."
   },
@@ -17,6 +18,7 @@
    "name": "Скачать трек из Suno | WAV",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Скачать трек из Suno в WAV без сжатия. Настоящий WAV, любой длины. 10 в день."
   },
@@ -25,6 +27,7 @@
    "name": "Текст песни",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Текст песни: пришли название — найду слова. Бесплатно."
   },
@@ -33,6 +36,7 @@
    "name": "Слова песни",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Слова песни: напиши название — пришлю текст. Бесплатно."
   },
@@ -41,6 +45,7 @@
    "name": "переводчик",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Переводчик: текст, фото и песни. Переведу на 8 языков. Бесплатно."
   },
@@ -49,6 +54,7 @@
    "name": "Обрезать песню",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Обрежу песню: скажи секунды — верну отрезок. Длинные аудио тоже беру."
   },
@@ -57,6 +63,7 @@
    "name": "Убрать вокал из песни",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Уберу вокал: инструментал стемами, 1–2 минуты. Ссылка или файл."
   },
@@ -65,6 +72,7 @@
    "name": "Скачать музыку из видео",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Скачать музыку из видео: пришли ссылку — верну MP3. 10 в день бесплатно."
   },
@@ -73,6 +81,7 @@
    "name": "Скачать песню из ИИ бесплатно",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Скачать песню из ИИ: MP3, промпт и текст. Бесплатно, 10 в день."
   },
@@ -81,6 +90,7 @@
    "name": "Перевод песни",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Перевод песни: пришли название — найду текст и переведу. Бесплатно."
   },
@@ -89,6 +99,7 @@
    "name": "Telegram: Contact @mp3_suno_bot",
    "owner": "ours",
    "alive": false,
+   "state": "не отвечает",
    "checked": "2026-12-07",
    "description": ""
   },
@@ -97,6 +108,7 @@
    "name": "Скачать музыку из ИИ и нейросети",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Скачать музыку из ИИ и нейросети: MP3 по ссылке. Бесплатно, 10 в день."
   },
@@ -105,6 +117,7 @@
    "name": "Nano Banana · Нано банан · нейросеть фото",
    "owner": "ours",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Нейросеть видео: AI видео и ИИ видео по описанию или из фото. Оживить фото, заменить лицо, убрать фон"
   },
@@ -113,6 +126,7 @@
    "name": "SunoDownloadBot",
    "owner": "other",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Скачивай из Suno свои треки бесплатно!"
   },
@@ -121,6 +135,7 @@
    "name": "Suno Downloader | Save MP3",
    "owner": "other",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Fast & free Suno AI music downloader.\nSave high-quality 320kbps MP3s with metadata tags without limits."
   },
@@ -129,6 +144,7 @@
    "name": "Suno downloader",
    "owner": "other",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "https://suno.com\n\nOur channel - https://t.me/SunoBotChannel\n\nTelegram bot creator and programmer.\n@Isaak_coen"
   },
@@ -137,6 +153,7 @@
    "name": "SUNO AI Нейросеть",
    "owner": "other",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Создание музыки в телеграм\t\tИП Насыров Р.М. ИНН 693100847030\truslandle@gmail.com"
   },
@@ -145,6 +162,7 @@
    "name": "K1ROMUSIC",
    "owner": "other",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Music and video from a link: Suno, YouTube, VK, Spotify, TikTok, Instagram… For K1RO MUSIC subscribers."
   },
@@ -153,6 +171,7 @@
    "name": "SoundCloud",
    "owner": "other",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Search and download tracks from SoundCloud using link, text or SC username, or search with inline support."
   },
@@ -161,6 +180,7 @@
    "name": "VK Music Bot",
    "owner": "other",
    "alive": true,
+   "state": "доступен",
    "checked": "2026-12-07",
    "description": "Find and get any music"
   }
