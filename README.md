@@ -38,7 +38,8 @@ download behaviour — only public availability.
 - Total: **20**
 - Reachable: **19**
 - Not answering: **1** — @mp3_suno_bot
+- Username free / bot deleted: **0** — —
 
-Last check: 2026-12-07T15:23:12+00:00 UTC.
+Last check: 2026-12-07T15:25:47+00:00 UTC.
 
 Independent project. Not affiliated with Suno AI. Descriptions belong to their bots.
