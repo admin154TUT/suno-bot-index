@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T04:17:31+00:00",
+ "generated": "2026-12-16T04:17:30+00:00",
  "total": 20,
  "alive": 19,
  "dead": 1,
@@ -10,8 +10,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "Ссылка Suno → MP3 + WAV + текст + видео. 10 треков в сутки, бесплатно."
+   "checked": "2026-12-16",
+   "description": "Скачать трек из Suno: MP3 с обложкой, WAV, текст и видео 720p. 10 в сутки."
   },
   {
    "handle": "SunoWavBot",
@@ -19,8 +19,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "WAV 44,1 кГц / 16 бит из ссылки на трек Suno. 10 файлов в сутки."
+   "checked": "2026-12-16",
+   "description": "WAV из Suno 44,1 кГц / 16 бит: пришли ссылку — верну файл. 10 в сутки."
   },
   {
    "handle": "text_pesni_robot",
@@ -28,8 +28,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "Найду текст песни по названию, ссылке или строке. Верну .txt."
+   "checked": "2026-12-16",
+   "description": "Найти текст песни: по названию, ссылке или строке. Верну текст и .txt."
   },
   {
    "handle": "ai_pesnya_bot",
@@ -37,8 +37,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "Найду песню по строке или припеву. Пришли строку — верну текст."
+   "checked": "2026-12-16",
+   "description": "Найти песню по строке или припеву: пришли строку — верну текст."
   },
   {
    "handle": "perevod_robot_bot",
@@ -46,8 +46,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "Перевод текста, фото и песен. 8 языков, без регистрации."
+   "checked": "2026-12-16",
+   "description": "Перевести текст, фото или песню: 8 языков, без регистрации."
   },
   {
    "handle": "SunoTextBot",
@@ -55,8 +55,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "Обрезка песни: пришли файл и секунды или отметь на волне."
+   "checked": "2026-12-16",
+   "description": "Обрезать песню: пришли файл и секунды — верну отрезок. 10 в сутки."
   },
   {
    "handle": "UbratVokalBot",
@@ -64,8 +64,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "Минус и акапелла из трека по ссылке или файлом. 1–2 минуты."
+   "checked": "2026-12-16",
+   "description": "Убрать вокал из песни: минус и акапелла по ссылке или файлом. 1–2 минуты."
   },
   {
    "handle": "track_from_video_bot",
@@ -73,8 +73,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "MP3 из видео: YouTube, TikTok, Reels, Shorts, VK, Instagram."
+   "checked": "2026-12-16",
+   "description": "Скачать музыку из видео: YouTube, TikTok, Reels, Shorts, VK, Instagram."
   },
   {
    "handle": "SunoPromptHelperBot",
@@ -82,8 +82,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "Ссылка на трек Suno → MP3, промпт и текст песни."
+   "checked": "2026-12-16",
+   "description": "Промпт для Suno: пришли ссылку на трек — верну промпт, MP3 и текст."
   },
   {
    "handle": "AIMusicCatalogBot",
@@ -91,7 +91,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Перевод песни: пришли название — найду текст и переведу. Бесплатно."
   },
   {
@@ -100,7 +100,7 @@
    "owner": "ours",
    "alive": false,
    "state": "нет такого бота",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": ""
   },
   {
@@ -109,8 +109,8 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
-   "description": "MP3 из Suno и других ИИ-сервисов по ссылке. 10 файлов в сутки."
+   "checked": "2026-12-16",
+   "description": "Скачать музыку из нейросетей Suno и Udio: MP3 по ссылке. 10 в сутки."
   },
   {
    "handle": "AlexCHATGPTrobot",
@@ -118,7 +118,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Нейросеть: AI видео и ИИ фото по описанию. Оживить фото, заменить лицо, убрать фон, создать песню в suno"
   },
   {
@@ -127,7 +127,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Скачивай из Suno свои треки бесплатно!"
   },
   {
@@ -136,7 +136,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Fast & free Suno AI music downloader.\nSave high-quality 320kbps MP3s with metadata tags without limits."
   },
   {
@@ -145,7 +145,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "https://suno.com\n\nOur channel - https://t.me/SunoBotChannel\n\nTelegram bot creator and programmer.\n@Isaak_coen"
   },
   {
@@ -154,7 +154,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Создание музыки в телеграм\t\tИП Насыров Р.М. ИНН 693100847030\truslandle@gmail.com"
   },
   {
@@ -163,7 +163,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Скачивай музыку, видео и фото по ссылке: Suno, YouTube, Reels, TikTok, VK, Spotify, Яндекс и SoundCloud. Бесплатно 👇"
   },
   {
@@ -172,7 +172,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Search and download tracks from SoundCloud using link, text or SC username, or search with inline support."
   },
   {
@@ -181,7 +181,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "description": "Find and get any music"
   }
  ]
