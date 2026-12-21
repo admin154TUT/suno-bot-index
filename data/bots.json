@@ -1,9 +1,27 @@
 {
- "generated": "2026-12-21T04:17:35+00:00",
- "total": 20,
- "alive": 19,
+ "generated": "2026-12-21T11:00:56+00:00",
+ "total": 22,
+ "alive": 21,
  "dead": 1,
  "bots": [
+  {
+   "handle": "tiktok_video_save_robot",
+   "name": "Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн",
+   "owner": "ours",
+   "alive": true,
+   "state": "доступен",
+   "checked": "2026-12-21",
+   "description": "Скачать видео из TikTok (Тик Ток) без водяного знака: ссылка → MP4. 20 в сутки."
+  },
+  {
+   "handle": "threads_video_robot",
+   "name": "Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн",
+   "owner": "ours",
+   "alive": true,
+   "state": "доступен",
+   "checked": "2026-12-21",
+   "description": "Скачать видео из Threads (Тредс) без водяного знака: ссылка → MP4. 20 в сутки."
+  },
   {
    "handle": "sunoMP3bot",
    "name": "Suno | Скачать музыку в Telegram",
