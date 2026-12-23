@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:17:32+00:00",
+ "generated": "2026-12-23T04:17:31+00:00",
  "total": 22,
  "alive": 21,
  "dead": 1,
@@ -10,7 +10,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Скачать видео из TikTok (Тик Ток) без водяного знака: ссылка → MP4. 20 в сутки."
   },
   {
@@ -19,7 +19,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Скачать видео из Threads (Тредс) без водяного знака: ссылка → MP4. 20 в сутки."
   },
   {
@@ -28,7 +28,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Скачать трек из Suno: MP3 с обложкой, WAV, текст и видео 720p. 10 в сутки."
   },
   {
@@ -37,7 +37,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "WAV из Suno 44,1 кГц / 16 бит: пришли ссылку — верну файл. 10 в сутки."
   },
   {
@@ -46,7 +46,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Найти текст песни: по названию, ссылке или строке. Верну текст и .txt."
   },
   {
@@ -55,7 +55,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Найти песню по строке или припеву: пришли строку — верну текст."
   },
   {
@@ -64,7 +64,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Переводчик онлайн: текст, слово, фото, меню, голосовые и песни. Любой язык, контекст и тон. Бесплатно, без регистрации."
   },
   {
@@ -73,7 +73,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Обрезать песню: пришли файл и секунды — верну отрезок. 10 в сутки."
   },
   {
@@ -82,7 +82,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Убрать вокал из песни: минус и акапелла по ссылке или файлом. 1–2 минуты."
   },
   {
@@ -91,7 +91,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Скачать музыку из видео: YouTube, TikTok, Reels, Shorts, VK, Instagram."
   },
   {
@@ -100,7 +100,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Промпт для Suno: пришли ссылку на трек — верну промпт, MP3 и текст."
   },
   {
@@ -109,7 +109,7 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Обрезать видео, сжать, убрать звук, кружок, гифка, субтитры. Видео в MP3. Бесплатно, 10 файлов в сутки."
   },
   {
@@ -118,7 +118,7 @@
    "owner": "ours",
    "alive": false,
    "state": "нет такого бота",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": ""
   },
   {
@@ -127,16 +127,16 @@
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Скачать музыку из нейросетей Suno и Udio: MP3 по ссылке. 10 в сутки."
   },
   {
    "handle": "AlexCHATGPTrobot",
-   "name": "Оживить фото • ИИ для создания видео • Бесплатный ии онлайн",
+   "name": "Оживить фото • ИИ видео создать • Бесплатный ии онлайн",
    "owner": "ours",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Оживить фото • Nano Banana • Kling • Seedream • Seedance • GPT Image. Бесплатные попытки"
   },
   {
@@ -145,7 +145,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Скачивай из Suno свои треки бесплатно!"
   },
   {
@@ -154,7 +154,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Download Suno AI songs in MP3/WAV + Audio FX Studio.\t📢 Ads, Broadcasts & API: @sunosaver_support_bot"
   },
   {
@@ -163,7 +163,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "https://suno.com\n\nOur channel - https://t.me/SunoBotChannel\n\nTelegram bot creator and programmer.\n@Isaak_coen"
   },
   {
@@ -172,7 +172,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Создание музыки в телеграм\t\tИП Насыров Р.М. ИНН 693100847030\truslandle@gmail.com"
   },
   {
@@ -181,7 +181,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Скачивай музыку, видео и фото по ссылке: Suno, YouTube, Reels, TikTok, VK, Spotify, Яндекс и SoundCloud. Бесплатно 👇"
   },
   {
@@ -190,7 +190,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Search and download tracks from SoundCloud using link, text or SC username, or search with inline support."
   },
   {
@@ -199,7 +199,7 @@
    "owner": "other",
    "alive": true,
    "state": "доступен",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "description": "Find and get any music"
   }
  ]
