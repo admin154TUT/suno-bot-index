@@ -1,12 +1,21 @@
 {
- "generated": "2026-12-27T04:17:36+00:00",
- "total": 23,
- "alive": 22,
+ "generated": "2026-12-27T10:22:19+00:00",
+ "total": 24,
+ "alive": 23,
  "dead": 1,
  "bots": [
   {
+   "handle": "Feyagent",
+   "name": "Обрезать видео и аудио — песню, музыку, трек, MP3, ролик, клип",
+   "owner": "ours",
+   "alive": true,
+   "state": "доступен",
+   "checked": "2026-12-27",
+   "description": "Обрезать видео и аудио: песню, музыку, трек, MP3, ролик, клип. 30 файлов в сутки, бесплатно, без регистрации."
+  },
+  {
    "handle": "transkribatsiya_robot",
-   "name": "Транскрибация — расшифровка аудио, голосовых и видео в текст",
+   "name": "— расшифровка аудио, голосовых и видео в текст",
    "owner": "ours",
    "alive": true,
    "state": "доступен",
@@ -15,12 +24,12 @@
   },
   {
    "handle": "tiktok_video_save_robot",
-   "name": "Скачать видео ТикТок YouTube Инста Pinterest без водяного знака",
+   "name": "Скачать видео из ВК",
    "owner": "ours",
    "alive": true,
    "state": "доступен",
    "checked": "2026-12-27",
-   "description": "Скачать видео из TikTok, YouTube, Instagram, Pinterest. TikTok — без водяного знака. 20 файлов в сутки."
+   "description": "Скачать видео из ВК, TikTok, YouTube, Instagram, Pinterest. TikTok — без водяного знака. 20 файлов в сутки."
   },
   {
    "handle": "threads_video_robot",
